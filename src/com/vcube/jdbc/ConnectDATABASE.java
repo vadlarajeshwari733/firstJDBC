@@ -10,6 +10,7 @@ import java.sql.Wrapper;
 public class ConnectDATABASE {
 
 	public static void main(String[] args) {
+		//push successfully
 		try {    //where formName is a static method its expecting string qualified class name
 		Class.forName("com.mysql.cj.jdbc.Driver");
 		//Unhandled exception type ClassNotFoundException Class is a  class from lava.lang default package from java
